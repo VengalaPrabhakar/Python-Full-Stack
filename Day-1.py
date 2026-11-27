@@ -62,7 +62,6 @@ print(notebook)
 fruit=input("enter fruit:")
 price=int(input())
 print(fruit,price)
-
 # days in a week
 no_of_days=input()
 print(no_of_days)
